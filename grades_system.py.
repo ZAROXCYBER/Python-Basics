@@ -5,6 +5,6 @@ def check_grades (grades_list ) :
         else :
             print("failed ")
 
-grades_list = [85, 40, 90, 75, 30]
+grades_list = [85, 40, 90, 75, 20]
 
 check_grades(grades_list )
